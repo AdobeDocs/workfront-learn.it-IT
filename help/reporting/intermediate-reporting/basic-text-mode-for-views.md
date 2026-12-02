@@ -28,13 +28,11 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 autotag-review: '2026-05-06T02:12:30.619Z'
-source-git-commit: 03d522789acef5234d60733543ad10bf4bb8e092
+source-git-commit: f03009abbb6bf1d008b3ff708ab196a1aefd91ef
 workflow-type: tm+mt
-source-wordcount: 736
+source-wordcount: '738'
 ht-degree: 89%
-
 ---
-
 # Esplora la modalità testo di base per le visualizzazioni in Workfront
 
 
@@ -59,7 +57,7 @@ In questo video scoprirai:
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470796/?captions=ita&quality=12&learn=on&enablevpops=0)
 
-## Attività &quot;Comprendere la modalità testo di base per le visualizzazioni&quot;
+## Attività &quot;Esplora la modalità testo di base per le visualizzazioni in Workfront&quot;
 
 ### Attività: vista a 4 elementi principali
 
