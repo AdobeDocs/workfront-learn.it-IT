@@ -72,7 +72,7 @@ Nell’esempio precedente (ricerca di “evento di beneficenza” nella descrizi
 
 ![Bilanciatore del carico di lavoro con rapporto sull’utilizzo](assets/isblank04.png)
 
-**Nota**: l’espressione CONTAINS fa distinzione tra maiuscole e minuscole. Ad esempio, se “Evento di beneficenza” è scritto in maiuscolo nel campo della descrizione, scrivi in maiuscolo quella frase nell’espressione.
+**Nota**: l’espressione CONTAINS è soggetta a distinzione maiuscole/minuscole. Ad esempio, se “Evento di beneficenza” è scritto in maiuscolo nel campo della descrizione, scrivi in maiuscolo quella frase nell’espressione.
 
 **CONTAINS(&quot;Evento beneficenza&quot;,{description})**
 
