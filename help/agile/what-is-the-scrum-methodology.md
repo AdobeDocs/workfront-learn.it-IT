@@ -52,7 +52,7 @@ I proprietari del prodotto possiedono il prodotto e hanno la visione di ciò che
 Gli Scrum Master aiutano il team a portare a termine il lavoro trovando le risorse necessarie e creando consenso all’interno del team per svolgere il proprio lavoro nel modo più efficiente possibile. Facilitano inoltre la comunicazione e il consenso durante tutto il processo.
 
 
-### Membri team
+### Membri del team
 
 Un team è solitamente interfunzionale e comprende membri con mansioni e competenze diverse. Sono responsabili della pianificazione, dell’esecuzione e della fornitura degli incrementi del prodotto. Trarranno beneficio dal trovarsi fisicamente nello stesso luogo o dall’avere accesso a strumenti che consentano una collaborazione rapida e semplice, sia tra loro durante il giorno che nelle riunioni quotidiane del team.
 
